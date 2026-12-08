@@ -1475,6 +1475,28 @@
     "scoreBreakdown": "Desc:14/25 | Real:10/25(?) | Vagas:3/15(?) | Bairro:3/10 | Ocup:2/10 | Prazo:8/15"
   },
   {
+    "id": "zuk-241068",
+    "tipo": "Casa",
+    "bairro": "Campo Comprido",
+    "endereco": "Rua Iris Antônio Campos,  369",
+    "lance": 696190.3,
+    "avaliacao": 760620,
+    "desconto": 8,
+    "modalidade": "Leilão 2ª Praça",
+    "encerramento": "2026-12-22",
+    "ocupacao": "ocupado",
+    "area": "121,46m² construída",
+    "fonte": "Portal Zuk",
+    "link": "https://www.portalzuk.com.br/imovel/pr/curitiba/campo-comprido/rua-iris-antonio-campos-369/38142-241068",
+    "prioridade": false,
+    "novo": true,
+    "precoM2": 5732,
+    "mediaM2Bairro": 9524,
+    "descontoReal": 40,
+    "score": 39,
+    "scoreBreakdown": "Desc:3/25 | Real:20/25 | Vagas:3/15(?) | Bairro:3/10 | Ocup:2/10 | Prazo:8/15"
+  },
+  {
     "id": "caixa-8787702389572",
     "tipo": "Imóvel",
     "bairro": "Santa Candida",
